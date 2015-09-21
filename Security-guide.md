@@ -6,8 +6,8 @@ This is a small security guide to show you what things you should or should not 
 By using it you not only prevent querying the server for every message, but also increase the security of the messages as it's more difficult to intercept the connection and spoof the public key.
 3. Protect all files from access through the website. If you want to use the Gateway in another PHP script, include the necessary files.
 4. Especially protect the private key file and the keystore. It's also does not hurt to protect your public key file.
-For instance the PHP keystore already provides a basic protection as the PHP script is parsed, so that the file won't be publicly visible even if a user is able to access the site. _[Not merged yet]_
-5. Use the TLS options of `ConnectionSettings` and choose strong settings for them. The example used in the Readme should include strong settings, but please be aware that this may change over the time as TLS develops. _[Not merged yet]_
+For instance the PHP keystore already provides a basic protection as the PHP script is parsed, so that the file won't be publicly visible even if a user is able to access the site.
+5. Use the TLS options of `ConnectionSettings` and choose strong settings for them. The example used in the Readme should include strong settings, but please be aware that this may change over the time as TLS develops.
 6. Use an encrypted file system, so your private key is protected.
 7. The best way to securely get the public key of a receiver is to extract it from the QR code.
 You can find the format of the QR code in the [Threema whitepaper](https://threema.ch/press-files/2_documentation/cryptography_whitepaper.pdf) (page 3).
