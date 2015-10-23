@@ -1,1 +1,1 @@
-Wiki of a fork of the Threema Gateway PHP SDK. The original version could be found here: https://github.com/rugk/threema-msgapi-sdk-php
+ 
