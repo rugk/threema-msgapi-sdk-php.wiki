@@ -14,4 +14,4 @@ Of `latestgithub` only [one release](https://github.com/rugk/threema-msgapi-sdk-
 
 When updating `official` with a new version from the website a release should be published. It should be named with the version number listed on the website.
 
-If `community` goes into a publishable state where enough changes compared to `official` are done and it is intended to publish it it may also be released there. In this case the version number should be independent of the version it is forked of, but it should mention the original Threema SDK version (e.g. `v0.1 (based on v1.1.2)`.
+If `community` goes into a publishable state where enough changes compared to `official` are done and it is intended to publish it it may also be released there. In this case the version number should be independent of the version it is forked of, but it should mention the original Threema SDK version (e.g. `v0.1 (based on v1.1.2`).
