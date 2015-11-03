@@ -1,6 +1,6 @@
 ## [Branches](https://github.com/rugk/threema-msgapi-sdk-php/branches)
 
-[`community`](https://github.com/rugk/threema-msgapi-sdk-php/tree/community) is a branch for development on the repo. It should always be kept up-to-date like `master`, but here you can change and tweak things.
+[`community`](https://github.com/rugk/threema-msgapi-sdk-php/tree/community) is a branch for development on the repo. It should always be kept up-to-date like `official`, but here you can change and tweak things.
 This is the default branch and all Pull Requests go to this one.
 
 [`official`](https://github.com/rugk/threema-msgapi-sdk-php/tree/official) should always be kept up-to-date with the [downloadable version](https://gateway.threema.ch/en/developer/sdk-php) from the homepage.
