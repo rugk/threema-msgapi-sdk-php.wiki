@@ -21,7 +21,7 @@ If you add a new PHP file it should always begin like this:
 ```
 
 Even if you are the author of this file you have to write Threema there.
-This is only a legal-thing, because it just shows that this file is part of this library and [is licensed](https://github.com/rugk/threema-msgapi-sdk-php/blob/community/LICENSE) under the MIT license.
+This is only a legal thing, because it shows that this file is part of this library and [is licensed](https://github.com/rugk/threema-msgapi-sdk-php/blob/community/LICENSE) under the MIT license.
 
 ## Code style
 
