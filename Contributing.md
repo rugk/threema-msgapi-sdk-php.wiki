@@ -1,4 +1,3 @@
-# Contributing guide for Threema Gateway SDK-PHP
 Nice to see you want to contribute to this library. :thumbsup: :tada:
 
 ## Where to contribute?
