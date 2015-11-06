@@ -1,3 +1,4 @@
+# Security guide
 This is a small security guide to show you what things you should or should not do. As it is just a guide it's up to you what rules you follow and what not.
 
 ## Do's
