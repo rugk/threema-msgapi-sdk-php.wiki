@@ -1,6 +1,6 @@
 ## [Branches](https://github.com/rugk/threema-msgapi-sdk-php/branches)
 
-[`community`](https://github.com/rugk/threema-msgapi-sdk-php/tree/community) is a branch for development on the repo. It should always be kept up-to-date like `official`, but here you can change and tweak things.
+[`master`](https://github.com/rugk/threema-msgapi-sdk-php/tree/master) is a branch for development on the repo. It should always be kept up-to-date like `official`, but here you can change and tweak things.
 This is the default branch and all Pull Requests go to this one.
 
 [`official`](https://github.com/rugk/threema-msgapi-sdk-php/tree/official) should always be kept up-to-date with the [downloadable version](https://gateway.threema.ch/en/developer/sdk-php) from the homepage.
@@ -14,4 +14,4 @@ Of `latestgithub` only [one release](https://github.com/rugk/threema-msgapi-sdk-
 
 When updating `official` with a new version from the website a release should be published. It should be named with the version number listed on the website.
 
-If `community` goes into a publishable state where enough changes compared to `official` are done and it is intended to publish it it may also be released there. In this case the version number should be independent of the version it is forked of, but it should mention the original Threema SDK version (e.g. `v0.1 (based on v1.1.2 of the original Threema SDK`).
+If `master` goes into a publishable state where enough changes compared to `official` are done and it is intended to publish it it may also be released there. In this case the version number should be independent of the version it is forked of, but it should mention the original Threema SDK version (e.g. `v0.1 (based on v1.1.2 of the original Threema SDK`).
