@@ -3,7 +3,7 @@ Nice to see you want to contribute to this library. :thumbsup: :tada:
 ## Where to contribute?
 
 As described in [What to know about this fork](What-to-know-about-this-fork) you should push your changes to 
-[`community`](https://github.com/rugk/threema-msgapi-sdk-php/tree/community), which is the default branch.
+[`master`](https://github.com/rugk/threema-msgapi-sdk-php/tree/master), which is the default branch.
 We understand that you may be want to have the changes added to the official Threema SDK hosted at the website. And this is possible, because Threema has expressed that *they will still accept patches* and further changes to their official SDK. If Pull Requests are merged we may periodically reach out to Threema to get these patches into the official SDK.
 
 ## Adding a new file
