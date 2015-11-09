@@ -6,7 +6,7 @@ This is the default branch and all Pull Requests go to this one.
 [`official`](https://github.com/rugk/threema-msgapi-sdk-php/tree/official) should always be kept up-to-date with the [downloadable version](https://gateway.threema.ch/en/developer/sdk-php) from the homepage.
 Except this no things should be modified here.
 
-[`latestgithub`](https://github.com/rugk/threema-msgapi-sdk-php/tree/latestgithub) is protected and should (and cannot) be changed. It shows the state before Threema [added the notice to their repo](https://github.com/threema-ch/threema-msgapi-sdk-php/commit/1452fdf8dc4774a38593519522a19db3ff54f3d0) that it is not be maintained anymore.
+[`latestgithub`](https://github.com/rugk/threema-msgapi-sdk-php/tree/latestgithub) is protected and should (and cannot) be changed. It shows the state before Threema [added the notice to their repo](https://github.com/threema-ch/threema-msgapi-sdk-php/commit/1452fdf8dc4774a38593519522a19db3ff54f3d0) that it is not maintained anymore.
 
 ## [Releases](https://github.com/rugk/threema-msgapi-sdk-php/releases)
 
