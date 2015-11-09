@@ -32,6 +32,10 @@ For instance the PHP keystore already provides a basic protection as the PHP scr
 4. Use the [TLS options of `ConnectionSettings`](https://github.com/rugk/threema-msgapi-sdk-php#creating-a-connection-with-advanced-options) and choose strong settings for them. The example used in the Readme should include strong settings, but please be aware that this may change over the time as TLS develops.
 5. The best way to securely get the public key of a receiver is to extract it from the QR code.
 You can find the format of the QR code in the [Threema whitepaper](https://threema.ch/press-files/2_documentation/cryptography_whitepaper.pdf) (page 3).
+6. If you use the callback URL...
+  1. Use a unique - not easily guessable - one.
+  2. Check your own SSL/TLS configuration with tools like [SSLLabs](https://www.ssllabs.com/). You may even consider using a new subdomain with a new SSL configuration which only supports a few TLS versions and/or ciphers (which are supported by the Threema Gateway server) to prevent downgrading attacks.
+  3. In your implementation always check the MAC of the message before you do anything else. If the MAC is not valid cancel the process and possibly log the failure.
 
 ## Don'ts
 1. Do not share your secret. If you also receive messages it is important that only you know your secret as this is the one which is used by the HMAC to verify the message.
