@@ -1,6 +1,7 @@
-## 1. Installation
+## 1. Preparation
 Install PHP 5.4 or later: http://php.net/manual/en/install.php
-For better encryption performance, install the libsodium PHP extension. This step is optional; if the libsodium PHP extension is not available, the SDK will automatically fall back to (slower) pure PHP code for ECC encryption.
+For better encryption performance, install the [libsodium PHP extension](https://paragonie.com/book/pecl-libsodium/read/00-intro.md#installing-libsodium). This step is optional; if the libsodium PHP extension is not available, the SDK will automatically fall back to (slower) pure PHP code for ECC encryption. A 64bit version of PHP is required for pure PHP encryption.
+
 To install the libsodium PHP extension:
 ```shell
 pecl install libsodium
@@ -21,13 +22,13 @@ git clone https://github.com/rugk/threema-msgapi-sdk-php.git
 ```
 
 ## 3. Unzip the file
-
 If you have downloaded the files from GitHub or the website you have to unzip them. To do so please follow these instructions. Replace `x.x.x` with the version number you downloaded.
+
 On **Mac/Linux**, run the following command in a terminal window:
 ```shell
 unzip threema-msgapi-sdk-php-x.x.x.zip
 ```
-*or*
+*or*  
 On **Windows**, right-click on the downloaded file (**threema-msgapi-sdk-php-x.x.x.zip**) file and select “Extract All...”. A dialog box opens; enter a location and click on “Extract”. 
 
 ## 4. Generate a keypair by running the tool
@@ -38,7 +39,9 @@ php threema-msgapi-tool.php -g privateKey.txt  publicKey.txt
 ```
 
 A new key pair will be generated. The private key will be saved in `privateKey.txt` and the public key in `publicKey.txt`. Both keys are formatted in hexadecimal with a prefix that indicates the key type.
-**IMPORTANT:** Create a backup (or preferably multiple backups) of your private key! If you lose it, your custom Threema ID will be unusable. Threema has no way to recover lost private keys for you, and it is also not possible to assign a new key to an existing ID. 
+
+**IMPORTANT:** Create a backup (or preferably multiple backups) of your private key! If you lose it, your custom Threema ID will be unusable. Threema has no way to recover lost private keys for you, and it is also not possible to assign a new key to an existing ID.  
+You should also keep the `privateKey.txt` file in a directory where it is accessible for the PHP-SDK, but not for visitors of the website. More information and important security tips can be found in [our Security guide](https://github.com/rugk/threema-msgapi-sdk-php/wiki/Security-guide).
 
 ## 5. Request custom Threema ID and submit key
 Log in to your profile on the Threema Gateway website, click on "ID" in the navigation bar and then "Request Threema ID".  
