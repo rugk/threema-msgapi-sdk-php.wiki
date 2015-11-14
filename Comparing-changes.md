@@ -38,7 +38,7 @@ What it does:
 
 
 ### Fix the issue with line endings
-In case you get "empty files" which are changed, this may be due to different line endings. You can fix it like this.
+In case you get "empty files" which are changed or a very large patch file, this may be due to different line endings. You can fix it like this.
 
 Fast mode:
 ```shell
@@ -60,9 +60,30 @@ What it does:
 * `dos2unix` converts the `CRLF` line endings to Unix ones (`LF`)
 * `-k` makes sure the modification date is not changed (just a cosmetic thing)
 
+# Apply patches
 
-## Thanks
-Thanks to these people/sources. If you get stuck at a specific part you may use them for further reference.
+## If you used `git diff`
+[ToDo]
+
+## If you used `diff`
+Replace `diff.patch` with the filename of your patch.
+```shell
+patch -u -p1 -i diff.patch
+```
+
+If you used the `-c` option previously you also have to use it now:
+```shell
+patch -c -p1 -i diff.patch
+```
+
+What it does:
+* `patch` applies the patch file
+* `-u` or `-c` specifies the format of the patch file (see above)
+* `-p1` specifies how many directories should be ignored starting from the patch path. If you previously were in one of the patch directories use `-p0` to keep all file paths.
+* `-i diff.patch` is the file which should be used
+
+## References
+Thanks to these people/sources. If you get stuck at a specific part you may use them for further information.
 * [Exclude a directory from git diff](https://stackoverflow.com/questions/4380945/exclude-a-directory-from-git-diff#4381121)
 * [Creating a patch file from a diff of 2 folders](https://stackoverflow.com/questions/2460558/creating-a-patch-file-from-a-diff-of-2-folders)
 * [How can I run dos2unix on an entire directory?](https://stackoverflow.com/questions/11929461/how-can-i-run-dos2unix-on-an-entire-directory#answer-22521008)
