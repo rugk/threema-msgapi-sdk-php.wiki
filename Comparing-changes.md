@@ -1,11 +1,10 @@
 This are some commands how to compare the changes between different parts of this SDK/repository.
-`|` indicates a OR conjunction, which means it shows the two different things can happen based on what command of the ones listed before you executed.
 
 ## Between the official and community version
 
 Show statistic:
 ```shell
-git diff official..master --name-only | grep -v '^doc' | xargs git diff --stat --color  official..master --
+git diff official..master --name-only | grep -v '^doc' | xargs git diff --stat --color  official..master
 ```
 
 Create patch file:
@@ -14,9 +13,10 @@ git diff official..master --name-only | grep -v '^doc' | xargs git diff official
 ```
 
 What it does:
-* get all different files of the official branch and the master (community) branch
-* exclude the directory `doc` as it is just
-* display a statistic of the differences | saves the differences into the patch file `diff.patch`
+* `git diff official..master --name-only` gets all different files of the official branch and the master (community) branch
+* `grep -v '^doc'` exclude the directory `doc` as it is just
+* `xargs git diff --stat --color  official..master` displays a statistic of the differences (OR)
+* `xargs git diff official..master -- > diff.patch` saves the differences into the patch file `diff.patch`
 
 ## Between a downloaded version and a a repo version
 [ToDo]
