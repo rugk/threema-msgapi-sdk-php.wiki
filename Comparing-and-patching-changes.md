@@ -24,12 +24,12 @@ What it does:
 
 Provided that you have two directories - `threema-msgapi-sdk-php` with a cloned version of this repo and `threema-msgapi-sdk-php-x.x.x` with a version downloaded (from the Threema homepage) - you can compare the directories like this:
 ```shell
-diff -u -r threema-msgapi-sdk-php threema-msgapi-sdk-php-1.1.3 > diff.patch
+diff -u -r threema-msgapi-sdk-php threema-msgapi-sdk-php-x.x.x > diff.patch
 ```
 
 Alternatively you may use this command if the one before does not work:
 ```shell
-diff -c -r threema-msgapi-sdk-php threema-msgapi-sdk-php-1.1.3 > diff.patch
+diff -c -r threema-msgapi-sdk-php threema-msgapi-sdk-php-x.x.x > diff.patch
 ```
 
 What it does:
