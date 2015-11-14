@@ -24,12 +24,12 @@ What it does:
 
 Provided that you have two directories - `threema-msgapi-sdk-php` with a cloned version of this repo and `threema-msgapi-sdk-php-x.x.x` with a version downloaded (from the Threema homepage) - you can compare the directories like this:
 ```shell
-diff -u -r threema-msgapi-sdk-php threema-msgapi-sdk-php-x.x.x > diff.patch
+diff -u -r -x '*.md' threema-msgapi-sdk-php threema-msgapi-sdk-php-x.x.x > diff.patch
 ```
 
 Alternatively you may use this command if the one before does not work:
 ```shell
-diff -c -r threema-msgapi-sdk-php threema-msgapi-sdk-php-x.x.x > diff.patch
+diff -c -r -x '*.md' threema-msgapi-sdk-php threema-msgapi-sdk-php-x.x.x > diff.patch
 ```
 
 What it does:
@@ -37,6 +37,7 @@ What it does:
 * `-r` also compares all files in subdirectories
 * `-u` uses the "unified" format which can be used by GNU diff and patch (OR)
 * `-c` uses the "compact" format, which is more common
+* `-x '*.md'` excludes all markdown files. If there are changes they should be integrated manually.
 * `> diff.patch` saves the output to a file, so it creates a patch
 
 
@@ -64,9 +65,12 @@ What it does:
 * `-k` makes sure the modification date is not changed (just a cosmetic thing)
 
 ## Apply patches
+Note than `git diff` also uses the compact (`-u`) format [ToDo: Verify this information] in some cases it is also possible to exchange the commands and still execute them successfully. However by using the correct command you also used when creating the patches you are on the safe side.
 
 ### If you used `git diff`
-[ToDo]
+```shell
+git apply gitdiff.patch
+```
 
 ### If you used `diff`
 Replace `diff.patch` with the filename of your patch.
