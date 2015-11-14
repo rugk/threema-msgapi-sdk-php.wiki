@@ -1,6 +1,8 @@
-This are some commands how to compare the changes between different parts of this SDK/repository.
+This are some commands how to compare the changes between different parts of this SDK/repository and how to patch them.
 
-## Between the official and community version
+## Compare changes
+
+### Between the official and community version
 
 Show statistic:
 ```shell
@@ -18,7 +20,7 @@ What it does:
 * `xargs git diff --stat --color  official..master` displays a statistic of the differences (OR)
 * `xargs git diff official..master -- > diff.patch` saves the differences into the patch file `diff.patch`
 
-## Between a downloaded version and a a repo version
+### Between a downloaded version and a a repo version
 
 Provided that you have two directories - `threema-msgapi-sdk-php` with a cloned version of this repo and `threema-msgapi-sdk-php-x.x.x` with a version downloaded (from the Threema homepage) - you can compare the directories like this:
 ```shell
@@ -37,7 +39,7 @@ What it does:
 * `> diff.patch` saves the output to a file, so it creates a patch
 
 
-### Fix the issue with line endings
+#### Fix the issue with line endings
 In case you get "empty files" which are changed or a very large patch file, this may be due to different line endings. You can fix it like this.
 
 Fast mode:
@@ -60,12 +62,12 @@ What it does:
 * `dos2unix` converts the `CRLF` line endings to Unix ones (`LF`)
 * `-k` makes sure the modification date is not changed (just a cosmetic thing)
 
-# Apply patches
+## Apply patches
 
-## If you used `git diff`
+### If you used `git diff`
 [ToDo]
 
-## If you used `diff`
+### If you used `diff`
 Replace `diff.patch` with the filename of your patch.
 ```shell
 patch -u -p1 -i diff.patch
@@ -82,7 +84,7 @@ What it does:
 * `-p1` specifies how many directories should be ignored starting from the patch path. If you previously were in one of the patch directories use `-p0` to keep all file paths.
 * `-i diff.patch` is the file which should be used
 
-## References
+### References
 Thanks to these people/sources. If you get stuck at a specific part you may use them for further information.
 * [Exclude a directory from git diff](https://stackoverflow.com/questions/4380945/exclude-a-directory-from-git-diff#4381121)
 * [Creating a patch file from a diff of 2 folders](https://stackoverflow.com/questions/2460558/creating-a-patch-file-from-a-diff-of-2-folders)
