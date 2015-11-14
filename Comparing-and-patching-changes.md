@@ -45,19 +45,19 @@ In case you get "empty files" which are changed or a very large patch file, this
 
 Fast mode:
 ```shell
-find threema-msgapi-sdk-php -not -path '*/\.*' -type f -not -name '*.jpg' -print0 | xargs -0 -n 2 -P 4 dos2unix -k
+find threema-msgapi-sdk-php -not -path '*/\.*' -type f -not \( -name '*.jpg' -o -name '*.png' -o -name '*.phar' -o -name '*.woff' -o -name '*.tff' -o -name '*.off' \) -print0 | xargs -0 -n 2 -P 4 dos2unix -k
 ```
 
 Slow mode:
 ```shell
-find threema-msgapi-sdk-php -not -path '*/\.*' -type f -not -name '*.jpg' -exec dos2unix -k {} \;
+find threema-msgapi-sdk-php -not -path '*/\.*' -type f -not \( -name '*.jpg' -o -name '*.png' -o -name '*.phar' -o -name '*.woff' -o -name '*.tff' -o -name '*.off' \) -exec dos2unix -k {} \;
 ```
 
 What it does:
 * `find threema-msgapi-sdk-php` looks in the directory `threema-msgapi-sdk-php`. You may use `.` instead if you are already in the directory of the repo.
 * `-not -path '*/\.*'` excludes hidden files starting with a dot (`.`) like `.git`
 * `-type f` says it should find files
-* `-not -name '*.jpg'` excludes jpg files (one test file is in this repo), which may break if they are modified
+* `-not \( -name '*.jpg' -o -name '*.png' [...] \) ` excludes files which may break if they are modified: .jpg, .png, .phar, .woff, .tff, .off
 * `-print0` passes the output to the next command
 * `xargs -0 -n 5 -P 4` executes the following command in a speed-optimized mode (4 processors used for 5 files each). Alternatively `-exec` is used in the second mode to process all files at once.
 * `dos2unix` converts the `CRLF` line endings to Unix ones (`LF`)
