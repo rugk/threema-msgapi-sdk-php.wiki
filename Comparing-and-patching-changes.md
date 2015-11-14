@@ -20,7 +20,7 @@ What it does:
 * `xargs git diff --stat --color  official..master` displays a statistic of the differences (OR)
 * `xargs git diff official..master -- > diff.patch` saves the differences into the patch file `diff.patch`
 
-### Between a downloaded version and a a repo version
+### Between a downloaded version and a repo version
 
 Provided that you have two directories - `threema-msgapi-sdk-php` with a cloned version of this repo and `threema-msgapi-sdk-php-x.x.x` with a version downloaded (from the Threema homepage) - you can compare the directories like this:
 ```shell
