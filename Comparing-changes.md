@@ -19,8 +19,25 @@ What it does:
 * `xargs git diff official..master -- > diff.patch` saves the differences into the patch file `diff.patch`
 
 ## Between a downloaded version and a a repo version
-[ToDo]
 
+Provided that you have two directories - `threema-msgapi-sdk-php` with a cloned version of this repo and `threema-msgapi-sdk-php-x.x.x` with a version downloaded (from the Threema homepage) - you can compare the directories like this:
+```shell
+diff -u threema-msgapi-sdk-php-1.1.3 threema-msgapi-sdk-php > diff.patch
+```
+
+Alternatively you may use this command if the one before does not work:
+```shell
+diff -c threema-msgapi-sdk-php-1.1.3 threema-msgapi-sdk-php > diff.patch
+```
+
+What it does:
+* `diff` compares the two directories afterwards
+* `-u` uses the "unified" format which can be used by GNU diff and patch (OR)
+* `-c` uses the "compact" format, which is more common
+* `> diff.patch` saves the output to a file, so it creates a patch
+
+
+### Fix the issue with line endings
 In case you get "empty files" which are changed, this may be due to different line endings. You can fix it like this.
 
 Fast mode:
@@ -45,7 +62,8 @@ What it does:
 
 
 ## Thanks
-Thanks to these people/sources:
+Thanks to these people/sources. If you get stuck at a specific part you may use them for further reference.
 * [Exclude a directory from git diff](https://stackoverflow.com/questions/4380945/exclude-a-directory-from-git-diff#4381121)
 * [Creating a patch file from a diff of 2 folders](https://stackoverflow.com/questions/2460558/creating-a-patch-file-from-a-diff-of-2-folders)
 * [How can I run dos2unix on an entire directory?](https://stackoverflow.com/questions/11929461/how-can-i-run-dos2unix-on-an-entire-directory#answer-22521008)
+* [Introduction: Using diff and patch](https://linuxacademy.com/blog/linux/introduction-using-diff-and-patch/)
