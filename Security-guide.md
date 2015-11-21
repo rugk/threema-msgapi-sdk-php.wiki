@@ -15,6 +15,7 @@ This is a list of files which should *never* be accessible to anyone accessing y
 This is a list of files which are recommend *not* to be accessible to anyone accessing your site. If they are accessible they do not provide an immediate security risk, but it is not advised to leave them in such a state.
 
 * the PHP source
+  * including the console tool `threema-msgapi-tool.php`
 * the documentation (`/doc`) if you downloaded it too; you can also delete this folder as it is not needed for the functionality of the SDK
 
 ### Files which may be accessible from the webserver
