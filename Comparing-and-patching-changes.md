@@ -16,7 +16,7 @@ git diff official..master --name-only | grep -v '^doc' | xargs git diff official
 
 What it does:
 * `git diff official..master --name-only` gets all different files of the official branch and the master (community) branch
-* `grep -v '^doc'` exclude the directory `doc` as it is just
+* `grep -v '^doc'` exclude the directory `doc` as it is just the documentation
 * `xargs git diff --stat --color  official..master` displays a statistic of the differences (OR)
 * `xargs git diff official..master -- > diff.patch` saves the differences into the patch file `diff.patch`
 
