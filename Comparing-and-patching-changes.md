@@ -46,7 +46,7 @@ In case you get "empty files" which are changed or a very large patch file, this
 
 Fast mode:
 ```shell
-find threema-msgapi-sdk-php -not -path '*/\.*' -type f -not \( -name '*.jpg' -o -name '*.png' -o -name '*.phar' -o -name '*.woff' -o -name '*.tff' -o -name '*.off' \) -print0 | xargs -0 -n 2 -P 4 dos2unix -k
+find threema-msgapi-sdk-php -not -path '*/\.*' -type f -not \( -name '*.jpg' -o -name '*.png' -o -name '*.phar' -o -name '*.woff' -o -name '*.tff' -o -name '*.off' \) -print0 | xargs -0 -n 5 -P 4 dos2unix -k
 ```
 
 Slow mode:
