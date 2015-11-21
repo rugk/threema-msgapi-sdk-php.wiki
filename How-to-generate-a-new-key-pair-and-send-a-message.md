@@ -53,7 +53,7 @@ Wait until your custom Threema ID has been reviewed and accepted. As this is a m
 When your ID has been accepted, you will receive an API secret for authentication with the service.
 
 ## 7. Send a message
-For the example below, let's say you want to send a message to the ID ECHOECHO*. Your custom ID is *MYAPIID and the API secret is df4oUM7eYei3kEAV.
+For the example below, let's say you want to send a message to the ID `ECHOECHO`*. Your custom ID is `*MYAPIID` and the API secret is `df4oUM7eYei3kEAV`.
 
 Before you can encrypt and send your message, you need to retrieve the recipient's public key. Type the following command to do that: 
 ```shell
@@ -73,6 +73,6 @@ echo "This is my message." | php threema-msgapi-tool.php -S ECHOECHO "*MYAPIID" 
 
 Your private key will be read from the file that you generated earlier on. The public key of the recipient can be passed directly on the command line.
 
-*Please note: the ECHOECHO ID does not return messages from API IDs, so you will not get anything back.
+*Please note: the `ECHOECHO` ID does not return messages from API IDs, so you will not get anything back.
 
 *Note:* Originally copied with permission from [the official hompage](https://gateway.threema.ch/en/developer/howto/create-keys/php).
