@@ -21,6 +21,8 @@ Alternatively use git to clone the last development version of the repo:
 git clone https://github.com/rugk/threema-msgapi-sdk-php.git
 ```
 
+You can also use Composer if you want to include this library into yours. To do so [please install Composer](https://getcomposer.org/doc/00-intro.md#installation-linux-unix-osx) and [include the library as a required library](https://getcomposer.org/doc/01-basic-usage.md). This library is called [`rugk/threema-msgapi-sdk-php`](https://packagist.org/packages/rugk/threema-msgapi-sdk-php).
+
 ## 3. Unzip the file
 If you have downloaded the files from GitHub or the website you have to unzip them. To do so please follow these instructions. Replace `x.x.x` with the version number you downloaded.
 
