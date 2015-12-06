@@ -65,7 +65,7 @@ What it does:
 * `-k` makes sure the modification date is not changed (just a cosmetic thing)
 
 ## Apply patches
-Note than `git diff` also uses the compact (`-u`) format [ToDo: Verify this information] in some cases it is also possible to exchange the commands and still execute them successfully. However by using the correct command you also used when creating the patches you are on the safe side.
+Note than `git diff` also uses the compact (`-u`) format. In most cases it is possible to exchange the commands and still execute them successfully. However by using the correct command you also used when creating the patches you are on the safe side.
 
 ### If you used `git diff`
 ```shell
