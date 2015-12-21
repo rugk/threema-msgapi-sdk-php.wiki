@@ -10,6 +10,7 @@ This is a list of files which should *never* be accessible to anyone accessing y
   * either your TXT key store: `keystore.txt`
   * or your PHP key store: `keystore.php` (already provides some protection if it is parsed by your webserver)
 * Your downloaded images and other files
+* The sample implementation of this SDK (directory: `/samples`) as they may contain files which allow attackers direct interaction with your ID
 
 ### Files which should *not* be accessible from the webserver
 This is a list of files which are recommend *not* to be accessible to anyone accessing your site. If they are accessible they do not provide an immediate security risk, but it is not advised to leave them in such a state.
