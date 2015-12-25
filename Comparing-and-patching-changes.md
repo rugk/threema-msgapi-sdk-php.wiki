@@ -6,7 +6,7 @@ This are some commands how to compare the changes between different parts of thi
 
 Show statistic:
 ```shell
-git diff official..master --name-only |  grep -v '^\.' | grep -v '^doc' | xargs git diff --stat --color  official..master
+git diff official..master --name-only |  grep -v '^\.' | grep -v '^doc' | xargs git diff --stat --color official..master -- 
 ```
 
 Create patch file:
