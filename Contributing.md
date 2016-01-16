@@ -6,6 +6,20 @@ As described in [What to know about this fork](What-to-know-about-this-fork) you
 [`master`](https://github.com/rugk/threema-msgapi-sdk-php/tree/master), which is the default branch.
 We understand that you may be want to have the changes added to the official Threema SDK hosted at the website. And this is possible, because Threema has expressed that *they will still accept patches* and further changes to their official SDK. If Pull Requests are merged we may periodically reach out to Threema to get these patches into the official SDK.
 
+## A note about submodules
+
+In this repo [submodules](https://www.git-scm.com/docs/git-submodule) are used. On GitHub you see them as links to other repositories and basically this is also what they are.  
+When you clone this repo, however you have to run two commands to use the repo with submodules:
+```Shell
+git submodule init
+```
+and
+```Shell
+git submodule update
+```
+
+Afterwards you should see all files in the directory with the submodule.
+
 ## Adding a new file
 
 If you add a new PHP file it should always begin like this:
