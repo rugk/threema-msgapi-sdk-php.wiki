@@ -18,7 +18,8 @@ and
 git submodule update
 ```
 
-Afterwards you should see all files in the directory with the submodule.
+Afterwards you should see all files in the directory with the submodule.  
+More information: [Git Tools - Submodules](https://www.git-scm.com/book/en/v2/Git-Tools-Submodules)
 
 ## Adding a new file
 
