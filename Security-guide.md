@@ -36,7 +36,7 @@ For instance the PHP keystore already provides a basic protection as the PHP scr
 You can find the format of the QR code in the [Threema whitepaper](https://threema.ch/press-files/2_documentation/cryptography_whitepaper.pdf) (page 3).
 6. If you use the callback URL...
   1. Use a unique - not easily guessable - one.
-  2. Check your own SSL/TLS configuration with tools like [SSLLabs](https://www.ssllabs.com/). You may even consider using a new subdomain with a new SSL configuration which only supports a few TLS versions and/or ciphers (which are supported by the Threema Gateway server) to prevent downgrading attacks.
+  2. Check your own SSL/TLS configuration with tools like [SSLLabs](https://www.ssllabs.com/). You may even consider using a new subdomain with a new SSL configuration which only supports a few TLS versions and/or ciphers (which are supported by the Threema Gateway server) to prevent downgrade attacks.
   3. In your implementation always check the MAC of the message before you do anything else. If the MAC is not valid cancel the process and possibly log the failure.
 7. If you use libsodium you can also delete the Salt directory at `source/Salt` to prevent downgrade attacks (which are not possible as far as we know, but it won't hurt). Create a new file inside of the empty folder called `autoload.php` to prevent PHP errors.  
 Note that - if you modify the source - you obviously must use the source in your application and you can delete the `.phar`.
