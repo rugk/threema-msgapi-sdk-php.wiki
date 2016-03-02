@@ -55,7 +55,7 @@ Wait until your custom Threema ID has been reviewed and accepted. As this is a m
 When your ID has been accepted, you will receive an API secret for authentication with the service.
 
 ## 7. Send a message
-For the example below, let's say you want to send a message to the ID `ECHOECHO`*. Your custom ID is `*MYAPIID` and the API secret is `df4oUM7eYei3kEAV`.
+For the example below, let's say you want to send a message to the ID `ECHOECHO`\*. Your custom ID is `*MYAPIID` and the API secret is `df4oUM7eYei3kEAV`.
 
 Before you can encrypt and send your message, you need to retrieve the recipient's public key. Type the following command to do that:
 
