@@ -8,4 +8,4 @@
 ## [Releases](https://github.com/rugk/threema-msgapi-sdk-php/releases)
 Of `latestgithub` only [one release](https://github.com/rugk/threema-msgapi-sdk-php/releases/tag/v1.1.2%40github) was created. As the branch is not updated this will be the only release.
 
-On `master` there are only minor differences to `official`, e.g. the doc folder is removed. All changes are committed to master and if Threema releases a new version on the Gateway website, this version is also released on GitHub.
+On `master` there are only minor differences to `official`, e.g. the doc folder is removed. All changes are committed to master and send to Threema. If Threema releases a new version on the Gateway website, this version is also released on GitHub.
