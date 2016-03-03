@@ -19,7 +19,7 @@ This is a list of files which are recommend _not_ to be accessible to anyone acc
 - the documentation (`/doc`) if you downloaded it too; you can also delete this folder as it is not needed for the functionality of the SDK
 
 ### Files which may be accessible from the webserver
-This is a list of files which do not provide a security risk if they are accessible or whcih even have to be accessible.
+This is a list of files which do not provide a security risk if they are accessible or which even have to be accessible.
 - Your public key file: `publicKey.txt`
 - Your callback URL if you also want to receive messages
 
