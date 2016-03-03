@@ -8,6 +8,4 @@
 ## [Releases](https://github.com/rugk/threema-msgapi-sdk-php/releases)
 Of `latestgithub` only [one release](https://github.com/rugk/threema-msgapi-sdk-php/releases/tag/v1.1.2%40github) was created. As the branch is not updated this will be the only release.
 
-When updating `official` with a new version from the website a release should be published. It should be named with the version number listed on the website.
-
-If `master` goes into a publishable state where enough changes compared to `official` are done and it is intended to publish it it may also be released there. In this case the version number should be independent of the version it is forked of, but it should mention the original Threema SDK version (e.g. `v0.1 (based on v1.1.2 of the original Threema SDK`).
+On `master` there are only minor differences to `official`, e.g. the doc folder is removed. All changes are committed to master and if Threema releases a new version on the Gateway website, this version is also released on GitHub.
