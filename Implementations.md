@@ -1,4 +1,4 @@
-This is a list of libraries or other software where this PHP_SDK is implemented. If you use the PHP-SDK you may add your own implementation here.
+This is a list of libraries or other software where this PHP-SDK is implemented. If you use the PHP-SDK you may add your own implementation here.
 
 Software                                                             | Description
 :------------------------------------------------------------------- | :----------------------------------------------------
