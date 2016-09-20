@@ -35,6 +35,8 @@ unzip threema-msgapi-sdk-php-x.x.x.zip
 
 _or_<br>On **Windows**, right-click on the downloaded file (**threema-msgapi-sdk-php-x.x.x.zip**) file and select "Extract All...". A dialog box opens; enter a location and click on "Extract".
 
+You may also [install Libsodium](https://paragonie.com/book/pecl-libsodium/read/00-intro.md#installing-libsodium) in this step as it is more secure than the PHP implementation of the NaCl, which is used when Libsodium is not available.
+
 ## 4. Generate a keypair by running the tool
 Open a shell (on Windows open the command line) and go to the directory where you have extracted the ZIP. Create a new private and public key by typing the following command:
 
