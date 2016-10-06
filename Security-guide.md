@@ -39,4 +39,5 @@ This is a list of files which do not provide a security risk if they are accessi
 10. If possible use curl v7.39 or higher, so that [key pinning can be used by this SDK](https://github.com/rugk/threema-msgapi-sdk-php#creating-a-connection-with-advanced-options).
 
 ## Don'ts
-1. Do not share your secret. If you also receive messages it is important that only you know your secret as this is the one which is used in the HMAC to verify the message.
+1. Do not share your secret. If you also receive messages it is important that only you know your secret as this is the one which is used in the HMAC to verify the message.  
+If the secret is compromised, generate a new one on the Threema Gateway site.
