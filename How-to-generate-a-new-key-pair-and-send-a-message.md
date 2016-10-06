@@ -46,7 +46,7 @@ php threema-msgapi-tool.php -g privateKey.txt  publicKey.txt
 
 A new key pair will be generated. The private key will be saved in `privateKey.txt` and the public key in `publicKey.txt`. Both keys are formatted in hexadecimal with a prefix that indicates the key type.
 
-**IMPORTANT:** Create a backup (or preferably multiple backups) of your private key! If you lose it, your custom Threema ID will be unusable. Threema has no way to recover lost private keys for you, and it is also not possible to assign a new key to an existing ID.<br>You should also keep the `privateKey.txt` file in a directory where it is accessible for the PHP-SDK, but not for visitors of the website. More information and important security tips can be found in [our Security guide](https://github.com/rugk/threema-msgapi-sdk-php/wiki/Security-guide).
+**IMPORTANT:** Create a backup (or preferably multiple backups) of your private key! If you lose it, your custom Threema ID will be unusable. Threema has no way to recover lost private keys for you, and it is also not possible to assign a new key to an existing ID.<br>You should also keep the `privateKey.txt` file in a directory where it is accessible for the PHP-SDK, but not for visitors of the website. More information and important security tips can be found in [our security guide](https://github.com/rugk/threema-msgapi-sdk-php/wiki/Security-guide).
 
 ## 5. Request custom Threema ID and submit key
 Log in to your profile on the Threema Gateway website, click on "ID" in the navigation bar and then "Request Threema ID".<br>Choose End-to-End mode, enter the desired ID, and copy & paste the public key from the `publicKey.txt` file.
