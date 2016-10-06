@@ -36,6 +36,7 @@ This is a list of files which do not provide a security risk if they are accessi
   1. Use a unique - not easily guessable - one.
   2. Check your own SSL/TLS configuration with tools like [SSLLabs](https://www.ssllabs.com/). You may even consider using a new subdomain with a new SSL configuration which only supports a few TLS versions and/or ciphers (which are supported by the Threema Gateway server) to prevent downgrade attacks.
   3. In your implementation always check the MAC of the message before you do anything else. If the MAC is not valid cancel the process and possibly log the failure.
+10. If possible use curl v7.39 or higher, so that [key pinning can be used by this SDK](https://github.com/rugk/threema-msgapi-sdk-php#creating-a-connection-with-advanced-options).
 
 ## Don'ts
 1. Do not share your secret. If you also receive messages it is important that only you know your secret as this is the one which is used in the HMAC to verify the message.
