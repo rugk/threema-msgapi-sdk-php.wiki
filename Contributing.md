@@ -4,7 +4,7 @@ Nice to see you want to contribute to this library. :thumbsup: :tada:
 As described in [What to know about this fork](What-to-know-about-this-fork) you should push your changes to  [`master`](https://github.com/rugk/threema-msgapi-sdk-php/tree/master), which is the default branch. We understand that you may be want to have the changes added to the official Threema SDK hosted at the website. And this is possible, because Threema has expressed that _they will still accept patches_ and further changes to their official SDK. If Pull Requests are merged we may periodically reach out to Threema to get these patches into the official SDK.
 
 ## Builds
-I use [box2](https://github.com/box-project/box2) to build the `.phar` files. A `box.json` is included in the repo, so you can use it instantly.
+There is a script called [`buildPhar.php`](https://github.com/rugk/threema-msgapi-sdk-php/blob/master/scripts/buildPhar.php) included in the repo. You can use it to build the phar file.
 
 ## A note about submodules
 In this repo [submodules](https://www.git-scm.com/docs/git-submodule) are used. On GitHub you see them as links to other repositories and basically this is also what they are.<br>When you clone this repo, however you have to run two commands to use the repo with submodules:
