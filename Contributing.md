@@ -28,7 +28,7 @@ If you add a new PHP file it should always begin like this:
 <?php
 /**
  * @author Threema GmbH
- * @copyright Copyright (c) 2016 Threema GmbH
+ * @copyright Copyright (c) 2016-2017 Threema GmbH
  */
 ```
 
